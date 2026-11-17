@@ -12,6 +12,9 @@ I build and evaluate AI and machine learning systems—from data preparation and
   <a href="https://youtube.com/@thomasadegokeai"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
   <a href="https://github.com/Thomasayanfeoluwa?tab=repositories"><img src="https://img.shields.io/badge/Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub repositories" /></a>
 </p>
+<a href="https://hub.xerj.org/contributors/Thomasayanfeoluwa">
+  <img src="https://hub.xerj.org/contributors/Thomasayanfeoluwa/badge.svg" alt="XERJ Corpus Hub contributor" height="28" />
+</a>
 
 </div>
 
