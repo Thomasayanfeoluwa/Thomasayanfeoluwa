@@ -217,11 +217,6 @@ I aim to make model behaviour measurable, deployment workflows reproducible, ope
 - **ML systems:** model serving, CI/CD, cloud deployment, observability, model monitoring, experiment tracking, and MLOps.
 - **Data engineering and analytics:** data quality, SQL, feature engineering, statistical analysis, and decision intelligence.
 
-## GitHub Activity
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com/?user=Thomasayanfeoluwa&hide_border=true" alt="GitHub contribution streak for Thomasayanfeoluwa" />
-</div>
 
 ## Let's Connect
 
