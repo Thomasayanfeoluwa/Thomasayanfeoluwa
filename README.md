@@ -2,9 +2,11 @@
 
 # Idowu Thomas
 
-**AI/ML Engineer · Applied AI & Machine Learning Systems**
+**AI Engineer | Machine Learning Engineer | LLM Applications & RAG | Python, Deep Learning, NLP, MLOps**
 
-I build AI systems that are measured before they are trusted, from data and modelling through evaluation, cloud deployment and monitoring.
+I engineer LLM applications, RAG systems and machine learning models that automate document- and data-heavy work, backed by rigorous evaluation, built-in safeguards and automated deployment.
+
+Former ML Intern @ FlyRank · Available for Full-Time & Contract Roles
 
 <a href="https://www.linkedin.com/in/idowu-thomas-56819433b"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:ayanfeoluwadegoke@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
@@ -24,7 +26,7 @@ I build AI systems that are measured before they are trusted, from data and mode
 
 ## Featured Projects
 
-> Live demos run on free-tier hosting, so the first load can take up to a minute to wake.
+> Live demonstrations run on free-tier hosting; the initial load may take up to a minute.
 
 ### Ledgewise: AI Invoice Processing with Human-in-the-Loop Review
 
